@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HO11/HO11.csproj" />
+  <Project Path="HO11Test/HO11Test.csproj" />
+</Solution>

@@ -1,0 +1,11 @@
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/bin/Debug/net10.0/HO11.deps.json
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/bin/Debug/net10.0/HO11.dll
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/bin/Debug/net10.0/HO11.pdb
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/obj/Debug/net10.0/HO11.GeneratedMSBuildEditorConfig.editorconfig
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/obj/Debug/net10.0/HO11.AssemblyInfoInputs.cache
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/obj/Debug/net10.0/HO11.AssemblyInfo.cs
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/obj/Debug/net10.0/HO11.csproj.CoreCompileInputs.cache
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/obj/Debug/net10.0/HO11.dll
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/obj/Debug/net10.0/refint/HO11.dll
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/obj/Debug/net10.0/HO11.pdb
+/Users/farwellca/Desktop/CS 509/HandsOn11/HO11/obj/Debug/net10.0/ref/HO11.dll
